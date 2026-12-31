@@ -1377,6 +1377,16 @@
           "total": 0
         }
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "results": [
+        {
+          "platform": "linkedin",
+          "sent": 0,
+          "total": 0
+        }
+      ]
     }
   ]
 }
